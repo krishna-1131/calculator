@@ -1,2 +1,2 @@
 # calculator
-"My First Github project"
+"This is a simple calculator program written in C language"
